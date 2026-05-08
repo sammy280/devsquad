@@ -1,0 +1,100 @@
+.header {
+  background: var(--paper2);
+  padding: 72px 5vw 56px;
+  text-align: center;
+}
+.header h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: clamp(36px, 5vw, 56px);
+  letter-spacing: -1px; margin-bottom: 14px;
+}
+.header p { font-size: 18px; color: var(--ink2); font-weight: 300; }
+
+.body {
+  padding: 72px 5vw 88px;
+  display: grid;
+  grid-template-columns: 1fr 1.4fr;
+  gap: 64px;
+  max-width: 960px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+.infoCol h2 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 28px; margin-bottom: 12px; letter-spacing: -0.4px;
+}
+.infoCol > p { font-size: 15px; color: var(--ink2); margin-bottom: 32px; line-height: 1.7; }
+
+.contactItems { display: flex; flex-direction: column; gap: 18px; margin-bottom: 32px; }
+.cItem { display: flex; align-items: flex-start; gap: 14px; }
+.cIcon {
+  width: 38px; height: 38px; border-radius: 9px;
+  background: var(--accent-light); color: var(--accent);
+  display: flex; align-items: center; justify-content: center;
+  flex-shrink: 0; margin-top: 1px;
+}
+.cItem div strong { display: block; font-size: 13px; font-weight: 500; color: var(--ink); }
+.cItem div span  { font-size: 14px; color: var(--ink2); }
+
+.availability {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--accent-light); color: var(--accent);
+  padding: 8px 16px; border-radius: 99px;
+  font-size: 13px; font-weight: 500;
+}
+.dot {
+  width: 7px; height: 7px; border-radius: 50%;
+  background: var(--accent2); animation: pulse 2s infinite;
+}
+@keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.35} }
+
+/* FORM */
+.formCol {
+  background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 36px;
+}
+
+.form { display: flex; flex-direction: column; gap: 18px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-size: 13px; font-weight: 500; color: var(--ink2); }
+
+input, select, textarea {
+  padding: 11px 14px;
+  border: 1px solid var(--line); border-radius: 8px;
+  font-family: inherit; font-size: 14px;
+  background: var(--paper); color: var(--ink);
+  outline: none; transition: border-color 0.2s;
+  width: 100%;
+}
+input:focus, select:focus, textarea:focus { border-color: var(--accent2); background: #fff; }
+textarea { resize: vertical; }
+
+.err { font-size: 12px; color: #c0392b; }
+
+.successBox {
+  display: flex; flex-direction: column; align-items: center;
+  text-align: center; gap: 14px; padding: 20px 0;
+}
+.successBox h3 { font-family: 'DM Serif Display', serif; font-size: 26px; }
+.successBox p { font-size: 15px; color: var(--ink2); max-width: 280px; }
+
+@media (max-width: 720px) {
+  .body { grid-template-columns: 1fr; gap: 40px; }
+  .row  { grid-template-columns: 1fr; }
+  .formCol { padding: 24px; }
+}
+
+.bookCall {
+  margin-bottom: 24px;
+  padding: 20px;
+  background: var(--accent-light);
+  border-radius: 12px;
+  border: 1px solid rgba(29,96,72,0.15);
+}
+.bookCall p {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
